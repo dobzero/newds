@@ -3,12 +3,12 @@ use std::io::Read;
 
 #[derive(Debug)]
 pub struct NdsFormat {
-    game_title: String,
-    game_code: u32,
-    maker_id: u16,
-    unit_code: u8,
-    device_type: u8,
-    card_size_v1: u8
+    pub game_title: String,
+    pub game_code: u32,
+    pub maker_id: u16,
+    pub unit_code: u8,
+    pub device_type: u8,
+    pub card_size_v1: u8
 }
 
 impl NdsFormat {
